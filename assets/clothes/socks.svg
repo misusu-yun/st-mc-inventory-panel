@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="袜子">
+  <path d="M16 10 L30 10 L30 40 L42 46 A6 6 0 0 1 39 56 L18 56 A6 6 0 0 1 12 50 L12 40 L16 36 Z" fill="#444a59" stroke="#161922" stroke-width="3" stroke-linejoin="round"/>
+  <line x1="17" y1="16" x2="29" y2="16" stroke="#c7d0e3" stroke-width="2.5"/>
+  <line x1="17" y1="22" x2="29" y2="22" stroke="#8592ad" stroke-width="2"/>
+  <path d="M36 14 L50 14 L50 42 L56 46 A5 5 0 0 1 53 54 L36 54 A4 4 0 0 1 32 50 L32 36 L36 32 Z" fill="#3a404e" stroke="#161922" stroke-width="3" stroke-linejoin="round" opacity="0.92"/>
+  <line x1="37" y1="20" x2="49" y2="20" stroke="#c7d0e3" stroke-width="2.5"/>
+</svg>

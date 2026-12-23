@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="海盐奶糖">
+  <g transform="rotate(-24 32 32)">
+    <polygon points="8,24 18,32 8,40" fill="#a8d1f0" stroke="#1e2d3b" stroke-width="2.5" stroke-linejoin="round"/>
+    <polygon points="56,24 46,32 56,40" fill="#a8d1f0" stroke="#1e2d3b" stroke-width="2.5" stroke-linejoin="round"/>
+    <rect x="17" y="21" width="30" height="22" rx="9" fill="#d9eefc" stroke="#1e2d3b" stroke-width="3"/>
+    <line x1="25" y1="22" x2="25" y2="42" stroke="#6aa9db" stroke-width="3"/>
+    <line x1="39" y1="22" x2="39" y2="42" stroke="#6aa9db" stroke-width="3"/>
+    <line x1="22" y1="27" x2="36" y2="27" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="鞋子">
+  <path d="M14 20 L30 20 L34 36 L52 40 A7 7 0 0 1 56 47 L56 50 L10 50 L10 28 A8 8 0 0 1 14 20 Z" fill="#73482c" stroke="#21140b" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="10" y="47" width="46" height="6" rx="2" fill="#382315" stroke="#21140b" stroke-width="2"/>
+  <line x1="28" y1="30" x2="36" y2="28" stroke="#e6d3b3" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="31" y1="36" x2="39" y2="34" stroke="#e6d3b3" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M16 26 L24 26" stroke="#a66e46" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

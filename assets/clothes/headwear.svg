@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="头饰">
+  <g transform="rotate(-18 32 34)">
+    <rect x="10" y="30" width="38" height="10" rx="5" fill="#d9b256" stroke="#3b2b0d" stroke-width="3"/>
+    <rect x="13" y="32" width="32" height="3" rx="1.5" fill="#f7e29c" opacity="0.7"/>
+    <polygon points="44,12 49,24 61,25 51,33 54,46 44,39 34,46 37,33 27,25 39,24" fill="#fae284" stroke="#3b2b0d" stroke-width="2.5" stroke-linejoin="round"/>
+    <circle cx="44" cy="29" r="3.5" fill="#fff7cc"/>
+  </g>
+</svg>

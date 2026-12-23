@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="手账本">
+  <rect x="14" y="10" width="36" height="44" rx="4" fill="#3a6b55" stroke="#12211a" stroke-width="3"/>
+  <rect x="14" y="10" width="9" height="44" rx="3" fill="#284d3c" stroke="#12211a" stroke-width="2.5"/>
+  <rect x="28" y="19" width="16" height="12" rx="2" fill="#ebe2c7" stroke="#1d2b24" stroke-width="1.8"/>
+  <line x1="31" y1="23" x2="41" y2="23" stroke="#7d7258" stroke-width="1.8"/>
+  <line x1="31" y1="27" x2="39" y2="27" stroke="#7d7258" stroke-width="1.8"/>
+  <rect x="44" y="36" width="8" height="6" rx="1" fill="#e6c36e" stroke="#12211a" stroke-width="1.8"/>
+</svg>

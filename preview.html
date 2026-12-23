@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MC 角色物品栏面板 - 独立预览</title>
+  <link rel="stylesheet" href="./style.css" />
+  <style>
+    html, body {
+      margin: 0;
+      min-height: 100%;
+      background:
+        radial-gradient(circle at 20% 15%, rgba(62, 82, 118, 0.25), transparent 40%),
+        radial-gradient(circle at 80% 80%, rgba(56, 112, 96, 0.16), transparent 42%),
+        #11131a;
+      color: #d7deeb;
+      font-family: "PingFang SC", "Microsoft YaHei", system-ui, -apple-system, sans-serif;
+    }
+    .mock-chat {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 40px 20px 120px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .mock-banner {
+      padding: 16px 20px;
+      border-radius: 8px;
+      background: rgba(28, 32, 42, 0.85);
+      border: 1px solid #2f3647;
+      line-height: 1.6;
+    }
+    .mock-banner h1 {
+      margin: 0 0 6px;
+      font-size: 18px;
+      color: #f0f4fc;
+    }
+    .mock-banner p {
+      margin: 0;
+      font-size: 13px;
+      color: #a6b1c7;
+    }
+    .mock-msg {
+      padding: 14px 18px;
+      border-radius: 8px;
+      background: rgba(24, 27, 36, 0.72);
+      border: 1px solid #252b38;
+      font-size: 14px;
+      line-height: 1.7;
+      color: #c2cce0;
+    }
+    .mock-msg strong {
+      color: #7ee0c1;
+    }
+    .mock-actions {
+      margin-top: 12px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .mock-btn {
+      padding: 7px 14px;
+      border-radius: 6px;
+      border: 1px solid #3f485e;
+      background: #232836;
+      color: #e6ebf5;
+      font-size: 13px;
+      cursor: pointer;
+    }
+    .mock-btn:hover {
+      background: #2d3446;
+      border-color: #52c9a6;
+    }
+  </style>
+</head>
+<body>
+  <main class="mock-chat">
+    <div class="mock-banner">
+      <h1>SillyTavern 扩展独立预览页</h1>
+      <p>右下角的方块背包按钮就是插件的悬浮窗入口：<strong>点击</strong>打开/收起 MC 风格角色物品栏面板，<strong>按住拖动</strong>可自由摆放位置。</p>
+      <div class="mock-actions">
+        <button class="mock-btn" type="button" onclick="window.STMcInventoryPanel?.open()">打开面板</button>
+        <button class="mock-btn" type="button" onclick="window.STMcInventoryPanel?.resetFabPosition()">重置悬浮按钮位置</button>
+      </div>
+    </div>
+    <div class="mock-msg"><strong>艾拉：</strong>傍晚的风刚刚好。我把提灯、手账本和宿舍钥匙都装在包里啦，点开右下角就能看到我现在穿着什么、身上带着什么。</div>
+    <div class="mock-msg"><strong>提示：</strong>本页仅模拟酒馆聊天背景，用来预览悬浮按钮、面板拖拽、衣物栏提示框、底部物品栏及右侧 6 种动作立绘切换交互。</div>
+  </main>
+  <script type="module" src="./index.js"></script>
+</body>
+</html>

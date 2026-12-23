@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="上衣">
+  <path d="M18 12 L46 12 L58 24 L48 34 L44 28 L44 54 L20 54 L20 28 L16 34 L6 24 Z" fill="#2c3e66" stroke="#101626" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M18 12 L32 30 L46 12 L40 12 L32 22 L24 12 Z" fill="#e2e8f5" stroke="#101626" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M32 24 L25 38 L32 35 L39 38 Z" fill="#cc515e" stroke="#101626" stroke-width="2" stroke-linejoin="round"/>
+  <line x1="20" y1="49" x2="44" y2="49" stroke="#d5dced" stroke-width="2.5"/>
+  <line x1="10" y1="26" x2="17" y2="33" stroke="#d5dced" stroke-width="2"/>
+  <line x1="54" y1="26" x2="47" y2="33" stroke="#d5dced" stroke-width="2"/>
+</svg>

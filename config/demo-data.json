@@ -1,0 +1,155 @@
+{
+  "character": {
+    "name": "艾拉",
+    "subtitle": "正面立绘 · 交互预览",
+    "defaultAction": "idle"
+  },
+  "equipment": [
+    {
+      "slot": "headwear",
+      "label": "头饰",
+      "itemName": "星月发夹",
+      "rarity": "稀有",
+      "icon": "assets/clothes/headwear.svg",
+      "description": "点缀着浅金色星徽的发夹，固定在左侧发丝间。"
+    },
+    {
+      "slot": "accessory",
+      "label": "饰品",
+      "itemName": "青铜挂坠",
+      "rarity": "精良",
+      "icon": "assets/clothes/accessory.svg",
+      "description": "一枚镶嵌微光玻璃珠的小巧项链挂坠。"
+    },
+    {
+      "slot": "top",
+      "label": "上衣",
+      "itemName": "藏青水手衫",
+      "rarity": "普通",
+      "icon": "assets/clothes/top.svg",
+      "description": "挺括的暗蓝系短款上衣，袖口有白色滚边。"
+    },
+    {
+      "slot": "bottom",
+      "label": "下装",
+      "itemName": "格纹百褶裙",
+      "rarity": "普通",
+      "icon": "assets/clothes/bottom.svg",
+      "description": "深灰与墨蓝交织的百褶裙，行动轻便。"
+    },
+    {
+      "slot": "socks",
+      "label": "袜子",
+      "itemName": "中筒针织袜",
+      "rarity": "普通",
+      "icon": "assets/clothes/socks.svg",
+      "description": "柔软的深炭灰针织中筒袜，袜口带有细条纹。"
+    },
+    {
+      "slot": "shoes",
+      "label": "鞋子",
+      "itemName": "棕皮系带鞋",
+      "rarity": "普通",
+      "icon": "assets/clothes/shoes.svg",
+      "description": "耐穿的复古深棕低跟皮鞋。"
+    }
+  ],
+  "actions": [
+    {
+      "id": "idle",
+      "label": "待机",
+      "image": "assets/poses/idle.svg",
+      "note": "放松站姿，默认正面立绘"
+    },
+    {
+      "id": "wave",
+      "label": "挥手",
+      "image": "assets/poses/wave.svg",
+      "note": "抬手打招呼"
+    },
+    {
+      "id": "sit",
+      "label": "坐下",
+      "image": "assets/poses/sit.svg",
+      "note": "坐在小方块木凳上休息"
+    },
+    {
+      "id": "happy",
+      "label": "开心",
+      "image": "assets/poses/happy.svg",
+      "note": "心情愉悦，闪闪发光"
+    },
+    {
+      "id": "angry",
+      "label": "生气",
+      "image": "assets/poses/angry.svg",
+      "note": "抱胸皱眉，有点不高兴"
+    },
+    {
+      "id": "shy",
+      "label": "害羞",
+      "image": "assets/poses/shy.svg",
+      "note": "脸颊泛红，眼神微避"
+    }
+  ],
+  "inventory": [
+    {
+      "id": "lantern",
+      "name": "小提灯",
+      "count": 1,
+      "rarity": "精良",
+      "icon": "assets/items/lantern.svg",
+      "description": "能发出温暖微光的便携黄铜提灯。"
+    },
+    {
+      "id": "notebook",
+      "name": "手账本",
+      "count": 1,
+      "rarity": "普通",
+      "icon": "assets/items/notebook.svg",
+      "description": "写满便签与草图的深绿色封面小本子。"
+    },
+    {
+      "id": "key",
+      "name": "宿舍钥匙",
+      "count": 1,
+      "rarity": "稀有",
+      "icon": "assets/items/key.svg",
+      "description": "串着小绳结的黄铜钥匙。"
+    },
+    {
+      "id": "potion",
+      "name": "薄荷糖水",
+      "count": 2,
+      "rarity": "精良",
+      "icon": "assets/items/potion.svg",
+      "description": "清凉提神的玻璃瓶饮品，微微发亮。"
+    },
+    {
+      "id": "candy",
+      "name": "海盐奶糖",
+      "count": 5,
+      "rarity": "普通",
+      "icon": "assets/items/candy.svg",
+      "description": "包装纸泛着蓝白光泽的小糖果。"
+    },
+    {
+      "id": "ribbon",
+      "name": "备用发带",
+      "count": 1,
+      "rarity": "普通",
+      "icon": "assets/items/ribbon.svg",
+      "description": "叠得整整齐齐的暗红色丝带。"
+    },
+    {
+      "id": "phone",
+      "name": "终端手机",
+      "count": 1,
+      "rarity": "精良",
+      "icon": "assets/items/phone.svg",
+      "description": "套着像素风保护壳的随身通讯设备。"
+    },
+    null,
+    null
+  ]
+}

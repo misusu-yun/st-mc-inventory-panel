@@ -1,0 +1,12 @@
+{
+  "display_name": "MC 角色物品栏面板",
+  "loading_order": 50,
+  "requires": [],
+  "optional": [],
+  "js": "index.js",
+  "css": "style.css",
+  "author": "misusu-yun",
+  "version": "0.1.0",
+  "homePage": "https://github.com/misusu-yun/st-mc-inventory-panel",
+  "auto_update": false
+}
