@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="杏色A字裙">
+  <rect x="17" y="12" width="30" height="7" rx="2" fill="#b89872" stroke="#302418" stroke-width="2.5"/>
+  <path d="M17 19 L47 19 L56 52 L8 52 Z" fill="#d9be9a" stroke="#302418" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="32" cy="27" r="2" fill="#6e5034"/>
+  <circle cx="32" cy="36" r="2" fill="#6e5034"/>
+  <circle cx="32" cy="45" r="2" fill="#6e5034"/>
+  <line x1="12" y1="48" x2="52" y2="48" stroke="#b89872" stroke-width="2"/>
+</svg>

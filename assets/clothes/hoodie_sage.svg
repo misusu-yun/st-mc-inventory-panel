@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="鼠尾草卫衣">
+  <path d="M18 12 L46 12 L58 26 L48 35 L44 28 L44 54 L20 54 L20 28 L16 35 L6 26 Z" fill="#5e806e" stroke="#18241d" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M20 12 C24 4 40 4 44 12 C40 20 24 20 20 12 Z" fill="#4f6e5d" stroke="#18241d" stroke-width="2.5"/>
+  <line x1="28" y1="18" x2="27" y2="30" stroke="#e4ebe6" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="36" y1="18" x2="37" y2="30" stroke="#e4ebe6" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M23 39 L41 39 L43 49 L21 49 Z" fill="#4f6e5d" stroke="#18241d" stroke-width="2" stroke-linejoin="round"/>
+</svg>

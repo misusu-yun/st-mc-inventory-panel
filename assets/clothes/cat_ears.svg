@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="绒毛猫耳发箍">
+  <path d="M12 48 C12 24 22 20 32 20 C42 20 52 24 52 48" fill="none" stroke="#363242" stroke-width="6" stroke-linecap="round"/>
+  <polygon points="14,28 12,10 28,22" fill="#474157" stroke="#17141f" stroke-width="2.8" stroke-linejoin="round"/>
+  <polygon points="17,24 16,15 24,22" fill="#f0a8b8"/>
+  <polygon points="50,28 52,10 36,22" fill="#474157" stroke="#17141f" stroke-width="2.8" stroke-linejoin="round"/>
+  <polygon points="47,24 48,15 40,22" fill="#f0a8b8"/>
+</svg>

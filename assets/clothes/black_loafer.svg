@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="学院乐福鞋">
+  <path d="M12 24 L29 24 L35 37 L53 40 A6 6 0 0 1 56 46 L56 50 L10 50 L10 30 A6 6 0 0 1 12 24 Z" fill="#2a2d36" stroke="#0d0e12" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="10" y="47" width="46" height="6" rx="2" fill="#17191f" stroke="#0d0e12" stroke-width="2"/>
+  <rect x="28" y="34" width="12" height="5" rx="2" fill="#e6c36e" stroke="#3b2b0d" stroke-width="1.5"/>
+  <path d="M16 30 L24 30" stroke="#5a6070" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

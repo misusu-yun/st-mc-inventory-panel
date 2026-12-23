@@ -1,101 +1,212 @@
 {
   "character": {
     "name": "艾拉",
-    "subtitle": "正面立绘 · 交互预览",
+    "subtitle": "实时换装 · 拖拽搭配",
     "defaultAction": "idle"
   },
-  "equipment": [
-    {
+  "equipmentSlots": [
+    { "slot": "headwear", "label": "头饰" },
+    { "slot": "accessory", "label": "饰品" },
+    { "slot": "top", "label": "上衣" },
+    { "slot": "bottom", "label": "下装" },
+    { "slot": "socks", "label": "袜子" },
+    { "slot": "shoes", "label": "鞋子" }
+  ],
+  "defaultEquipment": {
+    "headwear": {
+      "id": "star_hairpin",
+      "name": "星月发夹",
+      "type": "clothing",
       "slot": "headwear",
-      "label": "头饰",
-      "itemName": "星月发夹",
+      "style": "star_hairpin",
       "rarity": "稀有",
       "icon": "assets/clothes/headwear.svg",
       "description": "点缀着浅金色星徽的发夹，固定在左侧发丝间。"
     },
-    {
+    "accessory": {
+      "id": "bronze_pendant",
+      "name": "青铜挂坠",
+      "type": "clothing",
       "slot": "accessory",
-      "label": "饰品",
-      "itemName": "青铜挂坠",
+      "style": "bronze_pendant",
       "rarity": "精良",
       "icon": "assets/clothes/accessory.svg",
       "description": "一枚镶嵌微光玻璃珠的小巧项链挂坠。"
     },
-    {
+    "top": {
+      "id": "sailor_navy",
+      "name": "藏青水手衫",
+      "type": "clothing",
       "slot": "top",
-      "label": "上衣",
-      "itemName": "藏青水手衫",
+      "style": "sailor_navy",
       "rarity": "普通",
       "icon": "assets/clothes/top.svg",
       "description": "挺括的暗蓝系短款上衣，袖口有白色滚边。"
     },
-    {
+    "bottom": {
+      "id": "plaid_skirt",
+      "name": "格纹百褶裙",
+      "type": "clothing",
       "slot": "bottom",
-      "label": "下装",
-      "itemName": "格纹百褶裙",
+      "style": "plaid_skirt",
       "rarity": "普通",
       "icon": "assets/clothes/bottom.svg",
       "description": "深灰与墨蓝交织的百褶裙，行动轻便。"
     },
-    {
+    "socks": {
+      "id": "knit_charcoal",
+      "name": "中筒针织袜",
+      "type": "clothing",
       "slot": "socks",
-      "label": "袜子",
-      "itemName": "中筒针织袜",
+      "style": "knit_charcoal",
       "rarity": "普通",
       "icon": "assets/clothes/socks.svg",
       "description": "柔软的深炭灰针织中筒袜，袜口带有细条纹。"
     },
-    {
+    "shoes": {
+      "id": "brown_lace",
+      "name": "棕皮系带鞋",
+      "type": "clothing",
       "slot": "shoes",
-      "label": "鞋子",
-      "itemName": "棕皮系带鞋",
+      "style": "brown_lace",
       "rarity": "普通",
       "icon": "assets/clothes/shoes.svg",
       "description": "耐穿的复古深棕低跟皮鞋。"
     }
-  ],
+  },
   "actions": [
-    {
-      "id": "idle",
-      "label": "待机",
-      "image": "assets/poses/idle.svg",
-      "note": "放松站姿，默认正面立绘"
-    },
-    {
-      "id": "wave",
-      "label": "挥手",
-      "image": "assets/poses/wave.svg",
-      "note": "抬手打招呼"
-    },
-    {
-      "id": "sit",
-      "label": "坐下",
-      "image": "assets/poses/sit.svg",
-      "note": "坐在小方块木凳上休息"
-    },
-    {
-      "id": "happy",
-      "label": "开心",
-      "image": "assets/poses/happy.svg",
-      "note": "心情愉悦，闪闪发光"
-    },
-    {
-      "id": "angry",
-      "label": "生气",
-      "image": "assets/poses/angry.svg",
-      "note": "抱胸皱眉，有点不高兴"
-    },
-    {
-      "id": "shy",
-      "label": "害羞",
-      "image": "assets/poses/shy.svg",
-      "note": "脸颊泛红，眼神微避"
-    }
+    { "id": "idle", "label": "待机", "note": "放松站姿，默认正面立绘" },
+    { "id": "wave", "label": "挥手", "note": "抬手打招呼" },
+    { "id": "sit", "label": "坐下", "note": "坐在小方块木凳上休息" },
+    { "id": "happy", "label": "开心", "note": "心情愉悦，闪闪发光" },
+    { "id": "angry", "label": "生气", "note": "抱胸皱眉，有点不高兴" },
+    { "id": "shy", "label": "害羞", "note": "脸颊泛红，眼神微避" }
   ],
-  "inventory": [
+  "defaultInventory": [
+    {
+      "id": "beret_wine",
+      "name": "酒红贝雷帽",
+      "type": "clothing",
+      "slot": "headwear",
+      "style": "beret_wine",
+      "rarity": "稀有",
+      "icon": "assets/clothes/beret_wine.svg",
+      "description": "微斜佩戴的羊毛贝雷帽，拖到头饰栏即可换上。"
+    },
+    {
+      "id": "cat_ears",
+      "name": "猫耳发箍",
+      "type": "clothing",
+      "slot": "headwear",
+      "style": "cat_ears",
+      "rarity": "精良",
+      "icon": "assets/clothes/cat_ears.svg",
+      "description": "软乎乎的深灰猫耳发箍，内侧是浅粉绒布。"
+    },
+    {
+      "id": "red_scarf",
+      "name": "红格围巾",
+      "type": "clothing",
+      "slot": "accessory",
+      "style": "red_scarf",
+      "rarity": "精良",
+      "icon": "assets/clothes/red_scarf.svg",
+      "description": "暖融融的格子围巾，非常适合秋冬搭配。"
+    },
+    {
+      "id": "star_brooch",
+      "name": "星徽领结",
+      "type": "clothing",
+      "slot": "accessory",
+      "style": "star_brooch",
+      "rarity": "稀有",
+      "icon": "assets/clothes/star_brooch.svg",
+      "description": "靛蓝色缎带领结，中央嵌着金色星徽。"
+    },
+    {
+      "id": "cream_sweater",
+      "name": "奶白针织衫",
+      "type": "clothing",
+      "slot": "top",
+      "style": "cream_sweater",
+      "rarity": "精良",
+      "icon": "assets/clothes/cream_sweater.svg",
+      "description": "松软温柔的粗线毛衣，搭配贝雷帽超合拍。"
+    },
+    {
+      "id": "hoodie_sage",
+      "name": "鼠尾草卫衣",
+      "type": "clothing",
+      "slot": "top",
+      "style": "hoodie_sage",
+      "rarity": "精良",
+      "icon": "assets/clothes/hoodie_sage.svg",
+      "description": "低饱和灰绿色连帽卫衣，日常休闲百搭。"
+    },
+    {
+      "id": "beige_skirt",
+      "name": "杏色A字裙",
+      "type": "clothing",
+      "slot": "bottom",
+      "style": "beige_skirt",
+      "rarity": "普通",
+      "icon": "assets/clothes/beige_skirt.svg",
+      "description": "前排三颗木扣的温柔杏色半裙。"
+    },
+    {
+      "id": "denim_shorts",
+      "name": "牛仔短裤",
+      "type": "clothing",
+      "slot": "bottom",
+      "style": "denim_shorts",
+      "rarity": "普通",
+      "icon": "assets/clothes/denim_shorts.svg",
+      "description": "清爽的浅靛蓝卷边牛仔短裤。"
+    },
+    {
+      "id": "ribbon_white",
+      "name": "蕾丝白短袜",
+      "type": "clothing",
+      "slot": "socks",
+      "style": "ribbon_white",
+      "rarity": "精良",
+      "icon": "assets/clothes/ribbon_white.svg",
+      "description": "袜口带花边与小粉点的棉质短袜。"
+    },
+    {
+      "id": "stripe_navy",
+      "name": "条纹长筒袜",
+      "type": "clothing",
+      "slot": "socks",
+      "style": "stripe_navy",
+      "rarity": "普通",
+      "icon": "assets/clothes/stripe_navy.svg",
+      "description": "深蓝白双杠学院风长筒袜。"
+    },
+    {
+      "id": "black_loafer",
+      "name": "学院乐福鞋",
+      "type": "clothing",
+      "slot": "shoes",
+      "style": "black_loafer",
+      "rarity": "精良",
+      "icon": "assets/clothes/black_loafer.svg",
+      "description": "带金色鞋扣的黑色皮质乐福鞋。"
+    },
+    {
+      "id": "canvas_mint",
+      "name": "薄荷帆布鞋",
+      "type": "clothing",
+      "slot": "shoes",
+      "style": "canvas_mint",
+      "rarity": "普通",
+      "icon": "assets/clothes/canvas_mint.svg",
+      "description": "轻快清新的薄荷绿白头帆布鞋。"
+    },
     {
       "id": "lantern",
       "name": "小提灯",
+      "type": "item",
       "count": 1,
       "rarity": "精良",
       "icon": "assets/items/lantern.svg",
@@ -104,6 +215,7 @@
     {
       "id": "notebook",
       "name": "手账本",
+      "type": "item",
       "count": 1,
       "rarity": "普通",
       "icon": "assets/items/notebook.svg",
@@ -112,6 +224,7 @@
     {
       "id": "key",
       "name": "宿舍钥匙",
+      "type": "item",
       "count": 1,
       "rarity": "稀有",
       "icon": "assets/items/key.svg",
@@ -120,6 +233,7 @@
     {
       "id": "potion",
       "name": "薄荷糖水",
+      "type": "item",
       "count": 2,
       "rarity": "精良",
       "icon": "assets/items/potion.svg",
@@ -128,6 +242,7 @@
     {
       "id": "candy",
       "name": "海盐奶糖",
+      "type": "item",
       "count": 5,
       "rarity": "普通",
       "icon": "assets/items/candy.svg",
@@ -136,6 +251,7 @@
     {
       "id": "ribbon",
       "name": "备用发带",
+      "type": "item",
       "count": 1,
       "rarity": "普通",
       "icon": "assets/items/ribbon.svg",
@@ -144,11 +260,18 @@
     {
       "id": "phone",
       "name": "终端手机",
+      "type": "item",
       "count": 1,
       "rarity": "精良",
       "icon": "assets/items/phone.svg",
       "description": "套着像素风保护壳的随身通讯设备。"
     },
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
     null,
     null
   ]

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="薄荷帆布鞋">
+  <path d="M14 22 L30 22 L35 37 L52 40 A6 6 0 0 1 56 46 L56 50 L10 50 L10 29 A7 7 0 0 1 14 22 Z" fill="#52b89e" stroke="#152e28" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M46 40 L56 46 L56 50 L44 50 Z" fill="#f0f4f7" stroke="#152e28" stroke-width="2"/>
+  <rect x="10" y="46" width="46" height="7" rx="2" fill="#f0f4f7" stroke="#152e28" stroke-width="2"/>
+  <line x1="28" y1="30" x2="36" y2="28" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="31" y1="36" x2="39" y2="34" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

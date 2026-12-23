@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="条纹长筒袜">
+  <path d="M16 8 L30 8 L30 40 L42 46 A6 6 0 0 1 39 56 L18 56 A6 6 0 0 1 12 50 L12 40 L16 36 Z" fill="#2c3b5c" stroke="#101624" stroke-width="3" stroke-linejoin="round"/>
+  <line x1="17" y1="14" x2="29" y2="14" stroke="#f0f4fc" stroke-width="3"/>
+  <line x1="17" y1="22" x2="29" y2="22" stroke="#f0f4fc" stroke-width="3"/>
+  <path d="M36 12 L50 12 L50 42 L56 46 A5 5 0 0 1 53 54 L36 54 A4 4 0 0 1 32 50 L32 36 L36 32 Z" fill="#24314d" stroke="#101624" stroke-width="3" stroke-linejoin="round"/>
+  <line x1="37" y1="18" x2="49" y2="18" stroke="#f0f4fc" stroke-width="3"/>
+  <line x1="37" y1="26" x2="49" y2="26" stroke="#f0f4fc" stroke-width="3"/>
+</svg>

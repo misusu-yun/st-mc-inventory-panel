@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="蕾丝白短袜">
+  <path d="M14 20 L30 20 L30 42 L42 47 A6 6 0 0 1 39 56 L18 56 A6 6 0 0 1 12 50 L12 42 L14 38 Z" fill="#ebeef5" stroke="#2c3342" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M14 20 Q18 15 22 20 Q26 15 30 20" fill="#f7f9fc" stroke="#2c3342" stroke-width="2"/>
+  <path d="M36 22 L50 22 L50 42 L56 47 A5 5 0 0 1 53 54 L36 54 A4 4 0 0 1 32 50 L32 38 L36 34 Z" fill="#dde2ed" stroke="#2c3342" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M36 22 Q40 17 43 22 Q46 17 50 22" fill="#f7f9fc" stroke="#2c3342" stroke-width="2"/>
+  <circle cx="22" cy="27" r="2.2" fill="#e87a8c"/>
+  <circle cx="43" cy="29" r="2" fill="#e87a8c"/>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="牛仔短裤">
+  <rect x="14" y="14" width="36" height="8" rx="2" fill="#496b96" stroke="#142030" stroke-width="2.5"/>
+  <path d="M14 22 L50 22 L54 48 L36 48 L32 34 L28 48 L10 48 Z" fill="#5b80ad" stroke="#142030" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="29" y="15" width="6" height="6" rx="1" fill="#e6c36e" stroke="#3b2b0d" stroke-width="1.4"/>
+  <line x1="12" y1="43" x2="29" y2="43" stroke="#99b6d9" stroke-width="2.2"/>
+  <line x1="35" y1="43" x2="52" y2="43" stroke="#99b6d9" stroke-width="2.2"/>
+</svg>

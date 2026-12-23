@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="红格围巾">
+  <path d="M36 30 L48 54 L39 55 L31 33 Z" fill="#a83440" stroke="#240b0e" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M12 22 C16 14 48 14 52 22 L50 34 C42 40 22 40 14 34 Z" fill="#c74452" stroke="#240b0e" stroke-width="3" stroke-linejoin="round"/>
+  <line x1="16" y1="26" x2="48" y2="26" stroke="#f0d7b8" stroke-width="2.2" opacity="0.75"/>
+  <line x1="25" y1="17" x2="23" y2="36" stroke="#7d1f29" stroke-width="2.2"/>
+  <line x1="39" y1="17" x2="41" y2="36" stroke="#7d1f29" stroke-width="2.2"/>
+  <line x1="40" y1="53" x2="47" y2="52" stroke="#f0d7b8" stroke-width="2"/>
+</svg>
